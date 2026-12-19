@@ -8,7 +8,7 @@ The site is in Finnish (default, no URL prefix) and English (under /en). Prices 
 - Craniosacral therapy: 60 min, €89 per session, in person in Espoo
 - Combination session (short-term therapy + craniosacral therapy): 90 min, €129 per session, in Espoo
 - Short-term therapy is not currently reimbursed by Kela; some employers cover it as an occupational wellbeing benefit
-- Booking: the site's "Book a session" button, the contact form, or email; paid in advance by card when booking
+- Booking: the site's "Book a session" button, the contact form, or email
 - Cancellations by email at least 24 hours in advance; late cancellations are charged in full
 - Craniosacral therapy is a complementary wellbeing treatment and does not replace medical examination or treatment
 
