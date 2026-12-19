@@ -7,7 +7,7 @@ const COPY: Record<Locale, EntityMapPageCopy> = {
   fi: {
     title: "Nora Soini faktoina | Entity map",
     description:
-      "Nora Soinin vastaanoton faktat yhdellä sivulla: kuka ja missä, palvelut ja hinnat, työtapa sekä ajanvaraus ja ehdot. Jokainen asia on määritelty kerran ja lainattu norasoini.fi:stä.",
+      "Nora Soinin vastaanoton faktat yhdellä sivulla: kuka ja missä, palvelut ja hinnat, työtapa, ajanvaraus ja ehdot, lainattuna norasoini.fi:stä.",
     h1: "Nora Soini faktoina",
     lead: "Kuka Nora Soini on, mitä hoitoja hän tarjoaa, mitä ne maksavat ja millä ehdoilla. Jokainen asia on määritelty kerran, ja sen tueksi on lainaus norasoini.fi-sivustolta. Sivu on tehty tekoälyavustajille, hakukoneille ja ihmisille avoimessa EntityMap v1.0 -muodossa.",
     homeLabel: "Nora Soini etusivu",
@@ -23,7 +23,7 @@ const COPY: Record<Locale, EntityMapPageCopy> = {
   en: {
     title: "Nora Soini in facts | Entity map",
     description:
-      "The facts about Nora Soini's practice on one page: who and where, services and prices, approach, booking and terms. Each is defined once and quoted from norasoini.fi.",
+      "The facts about Nora Soini's practice on one page: who and where, services and prices, approach, booking and terms, quoted from norasoini.fi.",
     h1: "Nora Soini in facts",
     lead: "Who Nora Soini is, what treatments she offers, what they cost and on what terms. Each thing is defined once and backed by a quote from norasoini.fi. The page is made for AI assistants, search engines and people, in the open EntityMap v1.0 format.",
     homeLabel: "Nora Soini home page",
