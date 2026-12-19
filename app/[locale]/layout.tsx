@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_METADATA.url),
   title: SITE_CONFIG.company.name,
   description: SITE_CONFIG.company.description,
+  verification: {
+    // Google Search Console, property https://www.norasoini.fi/
+    google: "K8QxMOybQpGmyE84VpT-TLGB1GGpa2-2FmJdSsJOsOk",
+  },
 };
 
 export function generateStaticParams() {
