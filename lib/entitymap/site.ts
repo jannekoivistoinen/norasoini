@@ -65,6 +65,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
       ["DESCRIBED_BY", "e_016"],
       ["DESCRIBED_BY", "e_017"],
       ["DESCRIBED_BY", "e_018"],
+      ["DESCRIBED_BY", "e_019"],
     ],
   },
   {
@@ -82,6 +83,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     chunks: [
       { page: "services", key: `${service(0)}.body`, line: 1 },
       { page: "home", key: "page.homepage.hero.trust3" },
+      { page: "home", key: faq(2, 3), sentences: 1 },
     ],
   },
 
@@ -236,6 +238,20 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
       en: "Therapy sessions can also be held online by video call. Craniosacral treatments are always in person.",
     },
     chunks: [{ page: "home", key: faq(2, 1) }],
+  },
+  {
+    id: "e_019",
+    type: "Concept",
+    schemaType: "DefinedTerm",
+    group: "terms",
+    name: { fi: "Maksuton tutustumispuhelu", en: "Free introductory call" },
+    description: {
+      fi: "Ennen ajanvarausta voi pyytää maksuttoman, sitoutumattoman 15 minuutin tutustumispuhelun lomakkeella tai sähköpostilla.",
+      en: "Before booking you can ask for a free, no-commitment 15-minute introductory call with the contact form or by email.",
+    },
+    chunks: [
+      { page: "home", key: faq(3, 3), sentences: 2 },
+    ],
   },
 
   // ── Who it is for ───────────────────────────────────────────────────────

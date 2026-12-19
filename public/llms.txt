@@ -8,6 +8,7 @@ The site is in Finnish (default, no URL prefix) and English (under /en). Prices 
 - Craniosacral therapy: 60 min, €89 per session, in person in Espoo
 - Combination session (short-term therapy + craniosacral therapy): 90 min, €129 per session, in Espoo
 - Short-term therapy is not currently reimbursed by Kela; some employers cover it as an occupational wellbeing benefit
+- Free 15-minute introductory call before booking; ask with the contact form or by email
 - Booking: the site's "Book a session" button, the contact form, or email
 - Cancellations by email at least 24 hours in advance; late cancellations are charged in full
 - Craniosacral therapy is a complementary wellbeing treatment and does not replace medical examination or treatment
@@ -22,7 +23,7 @@ Contact: nora@norasoini.fi
 
 ## Pages
 
-- [Home](https://www.norasoini.fi/en): introduction, situations Nora can help with, and frequently asked questions
+- [Home](https://www.norasoini.fi/en): introduction, situations Nora can help with, how to get started, and frequently asked questions (therapy, craniosacral therapy, sessions and location, payments and booking, cancellations)
 - [Services](https://www.norasoini.fi/en/services): short-term therapy, craniosacral therapy and combination sessions, how a session unfolds, client testimonials
 - [About Nora](https://www.norasoini.fi/en/about): her background, training and the three cornerstones of her practice
 - [Pricing](https://www.norasoini.fi/en/pricing): prices and session lengths

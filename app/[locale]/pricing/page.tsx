@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { COMPANY_METADATA, SITE_CONFIG, localePath } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { pricingGraph } from "@/lib/structured-data";
 import PricingPage from "@/components/pages/PricingPage";
 
 type Props = {
@@ -53,95 +54,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-
-  const priceSchema = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: locale === "fi" ? "Hinnasto" : "Pricing",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        item: {
-          "@type": "Offer",
-          name: locale === "fi" ? "Lyhytterapia" : "Short-term therapy",
-          description:
-            locale === "fi"
-              ? "Tavoitteellista ja käytännönläheistä keskusteluapua, 60 min, Espoossa tai etänä"
-              : "Goal-oriented conversational support, 60 min, in Espoo or online",
-          price: "89",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: "89",
-            priceCurrency: "EUR",
-          },
-          seller: {
-            "@type": "LocalBusiness",
-            "@id": `${COMPANY_METADATA.url}#localbusiness`,
-          },
-        },
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        item: {
-          "@type": "Offer",
-          name:
-            locale === "fi"
-              ? "Kraniosakraaliterapia"
-              : "Craniosacral therapy",
-          description:
-            locale === "fi"
-              ? "Lempeä, kuuntelevaan kosketukseen perustuva hoito, 60 min, Espoossa"
-              : "Gentle treatment based on listening touch, 60 min, in Espoo",
-          price: "89",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: "89",
-            priceCurrency: "EUR",
-          },
-          seller: {
-            "@type": "LocalBusiness",
-            "@id": `${COMPANY_METADATA.url}#localbusiness`,
-          },
-        },
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        item: {
-          "@type": "Offer",
-          name:
-            locale === "fi"
-              ? "Yhdistelmähoito: lyhytterapia + kraniosakraaliterapia"
-              : "Combination session: short-term therapy + craniosacral therapy",
-          description:
-            locale === "fi"
-              ? "Kokonaisvaltainen hoito, 90 min, Espoossa"
-              : "Holistic care for both mind and body, 90 min, in Espoo",
-          price: "129",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: "129",
-            priceCurrency: "EUR",
-          },
-          seller: {
-            "@type": "LocalBusiness",
-            "@id": `${COMPANY_METADATA.url}#localbusiness`,
-          },
-        },
-      },
-    ],
-  };
+  const structuredData = pricingGraph(locale === "en" ? "en" : "fi");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(priceSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <PricingPage />
     </>

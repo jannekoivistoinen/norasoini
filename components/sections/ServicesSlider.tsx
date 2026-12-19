@@ -39,7 +39,7 @@ export default function ServicesSlider() {
             <div className="relative w-full rounded-2xl overflow-hidden mb-6 aspect-square">
               <Image
                 src={serviceImages[i % serviceImages.length]}
-                alt={item.title}
+                alt=""
                 fill
                 sizes="(max-width: 768px) 83vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover hover:scale-[101%] transition-transform duration-500"

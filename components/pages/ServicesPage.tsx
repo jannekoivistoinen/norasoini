@@ -100,7 +100,7 @@ export default function ServicesPage() {
               >
                 <Image
                   src={serviceImages[i % serviceImages.length]}
-                  alt={item.title}
+                  alt=""
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"

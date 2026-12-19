@@ -2,8 +2,8 @@
   "page": {
     "homepage": {
       "metadata": {
-        "title": "Nora Soini – Lyhytterapeutti & kraniosakraaliterapeutti Espoo",
-        "description": "Läsnäolon ja systeemisyyden lyhytterapeutti sekä kraniosakraaliterapeutti Espoossa. Tarjoan yksilöterapiaa ja kehollisia hoitoja.",
+        "title": "Lyhytterapia ja kraniosakraaliterapia Espoossa | Nora Soini",
+        "description": "Läsnäolon ja systeemisyyden lyhytterapeutti ja kraniosakraaliterapeutti Tapiolan alueella Espoossa. Lyhytterapiaa myös etänä. Maksuton 15 min tutustumispuhelu.",
         "keywords": [
           "terapia",
           "lyhytterapia",
@@ -55,6 +55,7 @@
       "about": {
         "quote": "\"Uskon, että jokaisessa ihmisessä on jo olemassa suunta kohti tasapainoa.\"",
         "attribution": "Nora Soini",
+        "portraitAlt": "Nora Soini istuu nojatuolissa valoisassa huoneessa",
         "heading": "Työskentelyni on rauhallista, asiakaslähtöistä ja luottamuksellista.",
         "description": "Työskentelyssäni tärkeintä on turvallinen, rauhallinen tila, jossa ihminen voi tulla kohdatuksi kokonaisena – kehon, tunteiden ja mielen tasolla.\n\nOma matkani tähän työhön on kulkenut pitkän henkilökohtaisen kasvun kautta. Omat kokemukseni ovat opettaneet minulle paljon ihmisyydestä ja siitä, miten ihminen voi löytää tien takaisin yhteyteen itseensä.",
         "cta": "Lue lisää Norasta"
@@ -100,65 +101,11 @@
             "description": "Epävarma, mikä sopii sinulle? Lähetä viesti – autan sinua löytämään sopivan tavan aloittaa."
           }
         ]
-      },
-      "faq": {
-        "heading": "Vastauksia yleisimpiin kysymyksiin",
-        "description": "On täysin tavallista, että terapia tai uusi hoitomuoto herättää kysymyksiä. Voit myös ottaa yhteyttä minuun sähköpostilla, nora@norasoini.fi",
-        "items": [
-          {
-            "question": "Miten tiedän, tarvitsenko terapiaa?",
-            "answer": "Jos jokin asia painaa mieltä tai elämäntilanne tuntuu kuormittavalta, terapia voi auttaa. Et tarvitse \"tarpeeksi suurta\" ongelmaa. Ensimmäinen tapaaminen on maksuton tutustuminen."
-          },
-          {
-            "question": "Onko terapia luottamuksellista?",
-            "answer": "Kyllä. Kaikki terapiatapaamisissa käsitellyt asiat ovat luottamuksellisia. Minulla on salassapitovelvollisuus."
-          },
-          {
-            "question": "Kuinka pitkään terapia kestää?",
-            "answer": "Lyhytterapia on tyypillisesti 5–20 tapaamista. Prosessin pituus suunnitellaan yksilöllisesti tarpeidesi mukaan."
-          },
-          {
-            "question": "Paljonko terapia maksaa ja saako sille Kela-korvausta?",
-            "answer": "Lyhytterapian ja kraniosakraaliterapian hinta on 89 € / kerta (60 min). Lyhytterapia ei tällä hetkellä kuulu Kela-korvauksen piiriin, mutta kannattaa tarkistaa työnantajasi tai vakuutusyhtiösi tilanne."
-          },
-          {
-            "question": "Voidaanko tapaamiset järjestää etänä?",
-            "answer": "Kyllä, lyhytterapiatapaamiset voidaan järjestää myös etänä videopuhelun välityksellä. Kraniosakraaliterapia tehdään aina Espoossa."
-          },
-          {
-            "question": "Pitääkö minun tietää jotain erityistä?",
-            "answer": "Ei mitään erityistä. Tulet sellaisena kuin olet."
-          },
-          {
-            "question": "Mitä kraniosakraaliterapia on?",
-            "answer": "Kraniosakraaliterapia on lempeä, kevyeen ja kuuntelevaan kosketukseen perustuva hoitomuoto, jonka tavoitteena on tukea rentoutumista ja rauhoittumista. Hoito etenee kiireettömästi, kehon tuntemuksia ja yksilöllisiä tarpeita kunnioittaen. Kraniosakraaliterapia on täydentävä hyvinvointihoito, eikä se korvaa lääketieteellistä tutkimusta tai hoitoa."
-          },
-          {
-            "question": "Millainen hoito on käytännössä?",
-            "answer": "Hoito tehdään vaatteet päällä hoitopöydällä leväten. Kosketus on hyvin kevyt ja hoito etenee rauhallisesti, asiakkaan kehoa kuunnellen. Monet kokevat hoidon syvästi rentouttavana."
-          },
-          {
-            "question": "Mihin hoito voi sopia?",
-            "answer": "Kraniosakraaliterapiaan tullaan usein silloin, kun kehossa tai mielessä on kuormitusta, stressiä, levottomuutta tai pitkittyneitä jännityksiä. Hoito voi auttaa pysähtymään, rauhoittumaan ja vahvistamaan yhteyttä omaan kehoon."
-          },
-          {
-            "question": "Hoidon ajatus",
-            "answer": "Kraniosakraaliterapiassa ajatellaan, että keholla on luontainen kyky hakeutua kohti tasapainoa. Hoito tukee tätä luonnollista palautumista lempeästi ja yksilöllisesti."
-          },
-          {
-            "question": "Mihin LST perustuu?",
-            "answer": "Läsnäolon ja systeemisyyden terapia (LST) yhdistää useita terapeuttisia suuntauksia: perhekonstellation, tunnekeskeisen terapian (EFT), HOT:n (hyväksymis- ja omistautumisterapia), ratkaisukeskeisen terapian sekä mindfulnessin. Ihmistä tarkastellaan kokonaisuutena."
-          },
-          {
-            "question": "Korvataanko kraniosakraaliterapia Kelalla?",
-            "answer": "Kraniosakraaliterapia ei korvaa lääkärin tutkimusta tai muuta terveydenhuollon palvelua, eikä siinä tehdä lääketieteellistä diagnoosia. Hoito ei kuulu Kela-korvauksen piiriin."
-          }
-        ]
       }
     },
     "services": {
       "metadata": {
-        "title": "Lyhytterapia ja kraniosakraaliterapia Espoossa ja verkossa – Nora Soini",
+        "title": "Palvelut: lyhytterapia ja kraniosakraaliterapia | Nora Soini",
         "description": "Lyhytterapiaa Espoossa ja etänä, kraniosakraaliterapiaa Espoossa sekä näitä yhdistävä hoito. Valitse keskustelu, kehollinen hoito tai molemmat.",
         "keywords": [
           "lyhytterapia",
@@ -232,9 +179,9 @@
         "cta": "Varaa aika"
       },
       "bento": {
-        "imageAlt1": "Nora Soini lyhytterapeutti Espoossa",
-        "imageAlt2": "Noran terapiatila Espoossa",
-        "imageAlt3": "Nora Soini kraniosakraaliterapia"
+        "imageAlt1": "Nora Soini pitelee sylissään mustaa koiraa puutalon edessä",
+        "imageAlt2": "Nora Soini katsoo hymyillen sinisen kehyksen läpi metsässä",
+        "imageAlt3": "Nora Soini kyykistyy metsässä kori vierellään"
       },
       "intro": {
         "ingressBelowPhoto": "Elämä on opettanut minulle paljon ihmisyydestä, ihmissuhteista ja siitä, miten syvästi kokemuksemme muovaavat meitä.",
@@ -303,7 +250,7 @@
     },
     "contact": {
       "metadata": {
-        "title": "Yhteystiedot – Nora Soini",
+        "title": "Varaa aika lyhytterapiaan Espoossa | Nora Soini",
         "description": "Varaa aika lyhytterapiaan tai kraniosakraaliterapiaan Espoossa tai etänä. Tarjoan maksuttoman 15 min tutustumispuhelun. Vastaan 1–2 arkipäivässä.",
         "keywords": ["yhteystiedot", "varaa aika", "nora soini", "espoo"]
       },
@@ -317,7 +264,7 @@
         "info": "Vastaanotto Tapiolan alueella Espoossa sekä etänä videopuhelun välityksellä. Tarjoan myös maksuttoman 15 minuutin tutustumispuhelun – lyhyt, sitoutumaton puhelu, jossa voit kertoa tilanteestasi ja kysyä mitä tahansa.",
         "email": "nora@norasoini.fi",
         "formTitle": "Lähetä viesti",
-        "portraitAlt": "Nora Soini – terapeutti Espoossa",
+        "portraitAlt": "Nora Soini istuu valoisassa huoneessa kasvin ja maalausten keskellä",
         "role": "Lyhytterapeutti & kraniosakraaliterapeutti"
       },
       "testimonials": {
@@ -369,8 +316,8 @@
     },
     "pricing": {
       "metadata": {
-        "title": "Hinnasto – Nora Soini",
-        "description": "Lyhytterapia ja kraniosakraaliterapia 89 € / kerta, yhdistelmähoito 129 €. Kaikki hinnat ja kestot – Nora Soini, Espoo.",
+        "title": "Hinnasto: lyhytterapia ja kraniosakraaliterapia | Nora Soini",
+        "description": "Lyhytterapia ja kraniosakraaliterapia 89 € / kerta (60 min), yhdistelmähoito 129 € (90 min). Vastaanotto Tapiolan alueella Espoossa, lyhytterapia myös etänä.",
         "keywords": ["hinnasto", "hinta", "varaa aika", "espoo", "nora soini"]
       },
       "hero": {
@@ -537,6 +484,10 @@
             {
               "question": "Pitääkö tapaamiseen valmistautua jotenkin?",
               "answer": "Et tarvitse erityistä valmistautumista. On hyvä varata hetki rauhoittumiseen ennen tapaamista, jos se on mahdollista – mutta sekään ei ole pakollista. Tule omana itsenäsi, juuri senhetkisessä tilanteessasi. Se on täysin riittävää."
+            },
+            {
+              "question": "Missä vastaanotto sijaitsee?",
+              "answer": "Vastaanotto on Tapiolan alueella Espoossa. Lyhytterapiatapaamiset voidaan pitää myös etänä videopuhelun välityksellä. Kraniosakraaliterapia ja yhdistelmähoito tehdään aina vastaanotolla."
             }
           ]
         },
@@ -545,7 +496,7 @@
           "items": [
             {
               "question": "Paljonko terapia maksaa ja saako sille Kela-korvausta?",
-              "answer": "Lyhytterapian ja kraniosakraaliterapian hinta on 89 € / kerta (60 min). Lyhytterapia ei tällä hetkellä kuulu Kela-korvauksen piiriin, joten se maksetaan kokonaan itse. Jotkut työnantajat tukevat terapiaa työhyvinvointietuuden kautta – kannattaa tarkistaa oman työnantajasi käytännöt."
+              "answer": "Lyhytterapian ja kraniosakraaliterapian hinta on 89 € / kerta (60 min) ja yhdistelmähoidon 129 € / kerta (90 min). Lyhytterapia ei tällä hetkellä kuulu Kela-korvauksen piiriin, joten se maksetaan kokonaan itse. Myöskään kraniosakraaliterapia ei kuulu Kela-korvauksen piiriin. Jotkut työnantajat tukevat terapiaa työhyvinvointietuuden kautta – kannattaa tarkistaa oman työnantajasi käytännöt."
             },
             {
               "question": "Miten voin varata ajan?",
@@ -554,6 +505,10 @@
             {
               "question": "Millä tavalla voin maksaa?",
               "answer": "Tapaaminen maksetaan paikan päällä."
+            },
+            {
+              "question": "Voinko jutella ennen kuin varaan ajan?",
+              "answer": "Kyllä. Tarjoan maksuttoman 15 minuutin tutustumispuhelun – lyhyen, sitoutumattoman puhelun, jossa voit kertoa tilanteestasi ja kysyä mitä tahansa. Pyydä puhelua yhteydenottolomakkeella tai sähköpostilla osoitteeseen nora@norasoini.fi."
             }
           ]
         },

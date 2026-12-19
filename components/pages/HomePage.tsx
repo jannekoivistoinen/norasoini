@@ -129,7 +129,7 @@ export default function HomePage() {
             >
               <Image
                 src={noraSoiniAboutPortrait}
-                alt="Nora Soini"
+                alt={t("about.portraitAlt")}
                 fill
                 className="object-cover"
                 sizes="(min-width: 768px) 50vw, 100vw"

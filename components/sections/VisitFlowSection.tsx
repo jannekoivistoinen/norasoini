@@ -31,7 +31,7 @@ export default function VisitFlowSection() {
             <div className="relative w-full rounded-2xl overflow-hidden mb-5 aspect-[4/5]">
               <Image
                 src={visitFlowImages[i % visitFlowImages.length]}
-                alt={step.title}
+                alt=""
                 fill
                 sizes="100vw"
                 className="object-cover"
@@ -56,7 +56,7 @@ export default function VisitFlowSection() {
               <div className="relative w-full rounded-2xl overflow-hidden mb-5 aspect-[4/5]">
                 <Image
                   src={visitFlowImages[i % visitFlowImages.length]}
-                  alt={step.title}
+                  alt=""
                   fill
                   sizes="(max-width: 1024px) 50vw, 33vw"
                   className="object-cover"

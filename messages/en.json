@@ -2,8 +2,8 @@
   "page": {
     "homepage": {
       "metadata": {
-        "title": "Nora Soini – Therapist & Craniosacral Therapy Espoo",
-        "description": "Short-term therapist in presence and systemic approaches and craniosacral therapist, based in Espoo.",
+        "title": "Short-term and craniosacral therapy in Espoo | Nora Soini",
+        "description": "Short-term therapy in Espoo and online, and craniosacral therapy in the Tapiola area of Espoo, with Nora Soini. Free 15-minute introductory call.",
         "keywords": [
           "therapy",
           "short-term therapy",
@@ -55,6 +55,7 @@
       "about": {
         "quote": "\"I believe every person already holds within them a direction towards balance.\"",
         "attribution": "Nora Soini",
+        "portraitAlt": "Nora Soini sitting in an armchair in a bright room",
         "heading": "My work is calm, client-centered, and confidential.",
         "description": "What matters most in my work is a safe, calm space where a person can be met as a whole – body, emotions and mind.\n\nMy path to this work has run through a long journey of personal growth. My own experiences have taught me a great deal about humanity and how a person can find their way back to connection with themselves.",
         "cta": "Read more about Nora"
@@ -100,65 +101,11 @@
             "description": "Not sure which option suits you? Send me a message and I will help you find the right way to start."
           }
         ]
-      },
-      "faq": {
-        "heading": "Answers to common questions",
-        "description": "It is completely normal for therapy or a new treatment to raise questions. You can also reach me at nora@norasoini.fi",
-        "items": [
-          {
-            "question": "How do I know if I need therapy?",
-            "answer": "If something is weighing on your mind or your life situation feels burdensome, therapy can help. You don't need a 'big enough' problem. The first meeting is a free introduction."
-          },
-          {
-            "question": "Is therapy confidential?",
-            "answer": "Yes. Everything discussed in therapy sessions is confidential. I am bound by professional secrecy."
-          },
-          {
-            "question": "How long does therapy last?",
-            "answer": "Short-term therapy is typically 5–20 sessions. The length of the process is planned individually according to your needs."
-          },
-          {
-            "question": "How much does therapy cost?",
-            "answer": "Short-term therapy and craniosacral therapy are €89 per session (60 min). Short-term therapy is not currently reimbursed by Kela (the Finnish social insurance institution), but it is worth checking with your employer or insurance company."
-          },
-          {
-            "question": "Can sessions be arranged remotely?",
-            "answer": "Yes, short-term therapy sessions can be arranged remotely via video call. Craniosacral therapy is always in Espoo."
-          },
-          {
-            "question": "Do I need to know anything in particular?",
-            "answer": "Nothing in particular. Come as you are."
-          },
-          {
-            "question": "What is craniosacral therapy?",
-            "answer": "Craniosacral therapy is a gentle form of treatment based on light, listening touch, aimed at supporting relaxation and calm. The session progresses unhurriedly, respecting your body's sensations and your individual needs. Craniosacral therapy is a complementary wellbeing treatment and does not replace medical examination or treatment."
-          },
-          {
-            "question": "What is the treatment like in practice?",
-            "answer": "The treatment is carried out fully clothed, lying on a therapy table. Touch is very light and the session progresses calmly, listening to the client's body. Many people find the treatment deeply relaxing."
-          },
-          {
-            "question": "Who is this treatment for?",
-            "answer": "People often come to craniosacral therapy when there is strain, stress, restlessness or chronic tension in body or mind. The treatment can help you pause, calm down and strengthen your connection to your own body."
-          },
-          {
-            "question": "The idea behind the treatment",
-            "answer": "Craniosacral therapy holds that the body has a natural capacity to move towards balance. The treatment supports this natural recovery gently and individually."
-          },
-          {
-            "question": "What is LST therapy based on?",
-            "answer": "Presence and Systemic Therapy (LST) combines several therapeutic approaches: family constellation, emotion-focused therapy (EFT), ACT (acceptance and commitment therapy), solution-focused therapy and mindfulness. The person is seen as a whole."
-          },
-          {
-            "question": "Is craniosacral therapy covered by insurance?",
-            "answer": "Craniosacral therapy does not replace a doctor's examination or other healthcare services, and no medical diagnosis is made. The treatment is not covered by Kela reimbursement."
-          }
-        ]
       }
     },
     "services": {
       "metadata": {
-        "title": "Short-term therapy and craniosacral therapy in Espoo and online – Nora Soini",
+        "title": "Services: short-term and craniosacral therapy | Nora Soini",
         "description": "Short-term therapy in Espoo and online, craniosacral therapy in Espoo, and combination sessions. Choose conversation, body-based care or both.",
         "keywords": [
           "short-term therapy",
@@ -232,9 +179,9 @@
         "cta": "Book a session"
       },
       "bento": {
-        "imageAlt1": "Nora Soini short-term therapist in Espoo",
-        "imageAlt2": "Nora's therapy space in Espoo",
-        "imageAlt3": "Nora Soini craniosacral therapy"
+        "imageAlt1": "Nora Soini holding a black dog in front of a wooden house",
+        "imageAlt2": "Nora Soini smiling through a blue frame in a forest",
+        "imageAlt3": "Nora Soini crouching in a forest with a basket beside her"
       },
       "intro": {
         "ingressBelowPhoto": "Life has taught me a great deal about being human, about relationships, and about how deeply our experiences shape us.",
@@ -302,7 +249,7 @@
     },
     "contact": {
       "metadata": {
-        "title": "Contact – Nora Soini",
+        "title": "Book a therapy session in Espoo | Nora Soini",
         "description": "Book a short-term therapy or craniosacral therapy session in Espoo or online. Free 15-min introductory call available. I respond within 1–2 business days.",
         "keywords": ["contact", "book a session", "nora soini", "espoo"]
       },
@@ -316,7 +263,7 @@
         "info": "Sessions in Espoo and online via video call.",
         "email": "nora@norasoini.fi",
         "formTitle": "Send a message",
-        "portraitAlt": "Nora Soini – therapist in Espoo",
+        "portraitAlt": "Nora Soini sitting in a bright room among a plant and paintings",
         "role": "Short-term therapist & craniosacral therapist"
       },
       "testimonials": {
@@ -368,7 +315,7 @@
     },
     "pricing": {
       "metadata": {
-        "title": "Pricing – Nora Soini",
+        "title": "Prices: short-term and craniosacral therapy | Nora Soini",
         "description": "Short-term therapy and craniosacral therapy €89 per session, combination sessions €129. All prices and session lengths – Nora Soini, Espoo.",
         "keywords": [
           "pricing",
@@ -537,6 +484,10 @@
             {
               "question": "Do I need to prepare for the meeting?",
               "answer": "No special preparation is needed. If you can, it is nice to take a moment to settle before the session – but it is not required. Come as you are, in whatever state you happen to be in. That is completely enough."
+            },
+            {
+              "question": "Where is the practice?",
+              "answer": "The practice is in the Tapiola area of Espoo. Short-term therapy sessions can also be held remotely via video call. Craniosacral therapy and combination sessions always take place at the practice."
             }
           ]
         },
@@ -545,7 +496,7 @@
           "items": [
             {
               "question": "How much does therapy cost?",
-              "answer": "Short-term therapy and craniosacral therapy are €89 per session (60 min). Short-term therapy is not currently reimbursed by Kela (the Finnish social insurance institution), so it is paid for out of pocket. Some employers cover therapy as part of occupational wellbeing benefits – it is worth checking your employer's policy."
+              "answer": "Short-term therapy and craniosacral therapy are €89 per session (60 min), and combination sessions €129 (90 min). Short-term therapy is not currently reimbursed by Kela (the Finnish social insurance institution), so it is paid for out of pocket. Craniosacral therapy is not covered by Kela either. Some employers cover therapy as part of occupational wellbeing benefits – it is worth checking your employer's policy."
             },
             {
               "question": "How can I book an appointment?",
@@ -554,6 +505,10 @@
             {
               "question": "How can I pay?",
               "answer": "Sessions are paid in advance by credit card at the time of booking."
+            },
+            {
+              "question": "Can I talk with you before booking?",
+              "answer": "Yes. I offer a free 15-minute introductory call – a short, no-commitment call where you can tell me about your situation and ask anything. Ask for a call with the contact form or by email at nora@norasoini.fi."
             }
           ]
         },

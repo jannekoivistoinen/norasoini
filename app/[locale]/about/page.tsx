@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { COMPANY_METADATA, SITE_CONFIG, localePath } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { aboutGraph } from "@/lib/structured-data";
 import AboutPage from "@/components/pages/AboutPage";
 
 // Update Props type to use PageProps
@@ -54,33 +55,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "page.about" });
-
-  const personSchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": `${COMPANY_METADATA.url}#person`,
-    name: "Nora Soini",
-    url: COMPANY_METADATA.url,
-    email: COMPANY_METADATA.contact.email,
-    image: `${COMPANY_METADATA.url}/og-image.jpg`,
-    jobTitle: t("credentials.titles.0"),
-    description: t("hero.heading"),
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Espoo",
-      addressCountry: "FI",
-    },
-    worksFor: {
-      "@id": `${COMPANY_METADATA.url}#localbusiness`,
-    },
-  };
+  const structuredData = aboutGraph(locale === "en" ? "en" : "fi");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <AboutPage />
     </>
