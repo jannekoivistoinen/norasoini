@@ -12,6 +12,7 @@ import { COMPANY_METADATA, SITE_CONFIG } from "@/lib/constants";
 import { Metadata } from "next";
 import { fontHtmlClassName } from "../fonts";
 import "../globals.css";
+import { entityMapUrl } from "@/lib/entitymap/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_METADATA.url),
@@ -53,6 +54,13 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={fontHtmlClassName}>
+      <head>
+        <link
+          rel="entitymap"
+          type="application/json"
+          href={entityMapUrl(locale === "en" ? "en" : "fi", "json")}
+        />
+      </head>
       <body className="flex flex-col min-h-screen bg-brand-bg">
         <a
           href="#main"
