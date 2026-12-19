@@ -1,0 +1,37 @@
+# Nora Soini
+
+> Nora Soini is a short-term therapist in presence and systemic approaches (LST) and a craniosacral therapist in Espoo, Finland. She offers short-term therapy in the Tapiola area of Espoo and online, craniosacral therapy in Tapiola, and combination sessions of both.
+
+The site is in Finnish (default, no URL prefix) and English (under /en). Prices change over time: read them from the pricing page rather than older copies.
+
+- Short-term therapy: 60 min, €89 per session, in Espoo or online by video call
+- Craniosacral therapy: 60 min, €89 per session, in person in Espoo
+- Combination session (short-term therapy + craniosacral therapy): 90 min, €129 per session, in Espoo
+- Short-term therapy is not currently reimbursed by Kela; some employers cover it as an occupational wellbeing benefit
+- Booking: the site's "Book a session" button, the contact form, or email; paid in advance by card when booking
+- Cancellations by email at least 24 hours in advance; late cancellations are charged in full
+- Craniosacral therapy is a complementary wellbeing treatment and does not replace medical examination or treatment
+
+Contact: nora@norasoini.fi
+
+## Facts
+
+- [Entity map](https://www.norasoini.fi/entitymap-en.html): every key fact about Nora Soini's practice (who and where, services and prices, approach, booking and terms) defined once with a source quote, in EntityMap v1.0 format
+- [entitymap-en.json](https://www.norasoini.fi/entitymap-en.json): the same facts as JSON
+- [Entity map suomeksi](https://www.norasoini.fi/entitymap.html) and [entitymap.json](https://www.norasoini.fi/entitymap.json)
+
+## Pages
+
+- [Home](https://www.norasoini.fi/en): introduction, situations Nora can help with, and frequently asked questions
+- [Services](https://www.norasoini.fi/en/services): short-term therapy, craniosacral therapy and combination sessions, how a session unfolds, client testimonials
+- [About Nora](https://www.norasoini.fi/en/about): her background, training and the three cornerstones of her practice
+- [Pricing](https://www.norasoini.fi/en/pricing): prices and session lengths
+- [Contact](https://www.norasoini.fi/en/contact): booking and contact form
+
+## Suomeksi
+
+- [Etusivu](https://www.norasoini.fi/)
+- [Palvelut](https://www.norasoini.fi/palvelut)
+- [Noran tarina](https://www.norasoini.fi/noran-tarina)
+- [Hinnasto](https://www.norasoini.fi/hinnasto)
+- [Yhteystiedot](https://www.norasoini.fi/yhteystiedot)

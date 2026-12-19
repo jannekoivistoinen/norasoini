@@ -58,5 +58,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [...homepageEntries, ...sitemapEntries];
+  // Entity maps: the site's facts with source quotes (EntityMap v1.0)
+  const entityMapEntries: MetadataRoute.Sitemap = ["/entitymap.html", "/entitymap-en.html"].map(
+    (path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.5,
+    }),
+  );
+
+  return [...homepageEntries, ...sitemapEntries, ...entityMapEntries];
 }
