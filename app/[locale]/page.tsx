@@ -1,20 +1,11 @@
 import { Metadata } from "next";
 import { COMPANY_METADATA } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { homeGraph } from "@/lib/structured-data";
 import HomePage from "@/components/pages/HomePage";
 
 type Props = {
   params: Promise<{ locale: string }>;
-};
-
-type FaqItem = {
-  question: string;
-  answer: string;
-};
-
-type FaqCategory = {
-  name: string;
-  items: FaqItem[];
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -63,106 +54,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-  const tComponent = await getTranslations({ locale, namespace: "component.faq" });
-  const faqCategories = tComponent.raw("categories") as FaqCategory[];
-  const allFaqItems = faqCategories.flatMap((cat) => cat.items);
-
-  const serviceNames =
-    locale === "fi"
-      ? ["Lyhytterapia", "Kraniosakraaliterapia", "Yhdistelmähoito"]
-      : ["Short-term therapy", "Craniosacral therapy", "Combination session"];
-
-  const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": `${COMPANY_METADATA.url}#website`,
-    name: COMPANY_METADATA.name,
-    url: COMPANY_METADATA.url,
-    inLanguage: ["fi", "en"],
-  };
-
-  const personLocalBusinessSchema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": `${COMPANY_METADATA.url}#person`,
-        name: "Nora Soini",
-        url: COMPANY_METADATA.url,
-        email: COMPANY_METADATA.contact.email,
-        image: `${COMPANY_METADATA.url}/og-image.jpg`,
-        jobTitle:
-          locale === "fi"
-            ? "Läsnäolon ja systeemisyyden lyhytterapeutti"
-            : "Short-term Therapist",
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Espoo",
-          addressCountry: "FI",
-        },
-        worksFor: { "@id": `${COMPANY_METADATA.url}#localbusiness` },
-      },
-      {
-        "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
-        "@id": `${COMPANY_METADATA.url}#localbusiness`,
-        name: COMPANY_METADATA.name,
-        url: COMPANY_METADATA.url,
-        email: COMPANY_METADATA.contact.email,
-        image: `${COMPANY_METADATA.url}/og-image.jpg`,
-        priceRange: "€€",
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Espoo",
-          addressCountry: "FI",
-        },
-        areaServed: [
-          { "@type": "City", name: "Espoo" },
-          locale === "fi"
-            ? { "@type": "Country", name: "Suomi" }
-            : { "@type": "Country", name: "Finland" },
-          locale === "fi" ? "Verkossa" : "Online",
-        ],
-        employee: { "@id": `${COMPANY_METADATA.url}#person` },
-        hasOfferCatalog: {
-          "@type": "OfferCatalog",
-          name: locale === "fi" ? "Terapiapalvelut" : "Therapy services",
-          itemListElement: serviceNames.map((name) => ({
-            "@type": "Offer",
-            itemOffered: { "@type": "Service", name },
-          })),
-        },
-      },
-    ],
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: allFaqItems.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
-    })),
-  };
+  const structuredData = homeGraph(locale === "en" ? "en" : "fi");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(personLocalBusinessSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <HomePage />
     </>

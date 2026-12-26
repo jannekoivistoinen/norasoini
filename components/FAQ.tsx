@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "motion/react";
 import { useTranslations } from "next-intl";
 import MarkdownText from "@/components/MarkdownText";
 import FadeIn from "@/components/ui/FadeIn";
@@ -32,48 +32,48 @@ const FAQCategory = ({
 }) => {
   return (
     <div className={`${index !== 0 ? "border-t border-black/10" : ""}`}>
-      <button
-        type="button"
-        className="flex w-full items-center justify-between py-5 text-left"
-        onClick={onClick}
-        aria-expanded={isOpen}
-        aria-controls={`faq-panel-${index}`}
-      >
-        <h3>
-          {index + 1}. {category.name}
-        </h3>
-        <span
-          className="flex-shrink-0 font-medium leading-none text-brand-primary"
-          aria-hidden
+      <h3>
+        <button
+          type="button"
+          className="flex w-full items-center justify-between py-5 text-left"
+          onClick={onClick}
+          aria-expanded={isOpen}
+          aria-controls={`faq-panel-${index}`}
         >
-          {isOpen ? "−" : "+"}
-        </span>
-      </button>
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2, ease: "easeInOut" }}
-            className="overflow-hidden"
-            id={`faq-panel-${index}`}
-          >
-            <div className="space-y-5 pb-6 pl-4">
-              {category.items.map((item, i) => (
-                <div key={i}>
-                  <p className="content font-medium text-black">
-                    {item.question}
-                  </p>
-                  <MarkdownText className="content mt-3 text-base text-black/70 [&_p]:mb-6 mb-6 md:mb-10 [&_p+p]:mt-6 md:[&_p+p]:mt-10">
-                    {item.answer}
-                  </MarkdownText>
-                </div>
-              ))}
+          <span>
+            {index + 1}. {category.name}
+          </span>
+          {/* The sign is drawn with CSS so it stays out of the heading text. */}
+          <span
+            className="flex-shrink-0 font-medium leading-none text-brand-primary before:content-[attr(data-sign)]"
+            data-sign={isOpen ? "−" : "+"}
+            aria-hidden
+          />
+        </button>
+      </h3>
+      {/* Answers stay in the HTML when closed, so search engines and AI
+          crawlers can read every FAQ answer (the FAQPage schema lists them). */}
+      <motion.div
+        initial={false}
+        animate={isOpen ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+        transition={{ duration: 0.2, ease: "easeInOut" }}
+        className="overflow-hidden"
+        id={`faq-panel-${index}`}
+        inert={!isOpen}
+      >
+        <div className="space-y-5 pb-6 pl-4">
+          {category.items.map((item, i) => (
+            <div key={i}>
+              <p className="content font-medium text-black">
+                {item.question}
+              </p>
+              <MarkdownText className="content mt-3 text-base text-black/70 [&_p]:mb-6 mb-6 md:mb-10 [&_p+p]:mt-6 md:[&_p+p]:mt-10">
+                {item.answer}
+              </MarkdownText>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          ))}
+        </div>
+      </motion.div>
     </div>
   );
 };

@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
     domain: "norasoini.fi",
     url: "https://www.norasoini.fi",
     description:
-      "Laillistettu läsnäolon ja systeemisyyden lyhytterapeutti Espoosta. Tarjoan yksilöterapiaa sekä kraniosakraaliterapiaa elämän muutoskohtiin.",
+      "Läsnäolon ja systeemisyyden lyhytterapeutti ja kraniosakraaliterapeutti Espoosta. Tarjoan lyhytterapiaa ja kraniosakraaliterapiaa elämän muutoskohtiin.",
     sitemapUrl: "https://www.norasoini.fi/sitemap.xml",
     logo: {
       default: "/logo.svg",
@@ -41,10 +41,6 @@ export const SITE_CONFIG = {
       contact: {
         fi: "yhteystiedot",
         en: "contact",
-      },
-      pricing: {
-        fi: "hinnasto",
-        en: "pricing",
       },
     },
     languageSwitcher: {

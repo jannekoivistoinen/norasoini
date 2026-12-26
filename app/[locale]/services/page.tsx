@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { COMPANY_METADATA, SITE_CONFIG, localePath } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { servicesGraph } from "@/lib/structured-data";
 import ServicesPage from "@/components/pages/ServicesPage";
 
 // Update Props type to use PageProps
@@ -52,39 +53,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-type ServiceItem = { title: string; intro: string };
-
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-  const tServices = await getTranslations({ locale, namespace: "page.services" });
-  const serviceItems = tServices.raw("items") as ServiceItem[];
-
-  const serviceSchemas = serviceItems.map((item, i) => ({
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${COMPANY_METADATA.url}#service-${i + 1}`,
-    name: item.title,
-    description: item.intro,
-    provider: {
-      "@type": "LocalBusiness",
-      "@id": `${COMPANY_METADATA.url}#localbusiness`,
-      name: COMPANY_METADATA.name,
-      url: COMPANY_METADATA.url,
-    },
-    areaServed: i === 0
-      ? [{ "@type": "City", name: "Espoo" }, locale === "fi" ? "Verkossa" : "Online"]
-      : { "@type": "City", name: "Espoo" },
-  }));
+  const structuredData = servicesGraph(locale === "en" ? "en" : "fi");
 
   return (
     <>
-      {serviceSchemas.map((schema, i) => (
-        <script
-          key={i}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <ServicesPage />
     </>
   );

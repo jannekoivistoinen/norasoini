@@ -10,7 +10,7 @@ import type { EntitySpec, PageSpec, SiteSpec } from "./build";
  */
 
 export type Locale = "fi" | "en";
-type PageKey = "home" | "services" | "about" | "pricing" | "contact";
+type PageKey = "home" | "services" | "about" | "contact";
 
 const BASE_URL = COMPANY_METADATA.url.replace(/\/$/, "");
 const ROUTES = SITE_CONFIG.i18n.routes;
@@ -65,6 +65,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
       ["DESCRIBED_BY", "e_016"],
       ["DESCRIBED_BY", "e_017"],
       ["DESCRIBED_BY", "e_018"],
+      ["DESCRIBED_BY", "e_019"],
     ],
   },
   {
@@ -82,6 +83,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     chunks: [
       { page: "services", key: `${service(0)}.body`, line: 1 },
       { page: "home", key: "page.homepage.hero.trust3" },
+      { page: "home", key: faq(2, 3), sentences: 1 },
     ],
   },
 
@@ -101,7 +103,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "home", key: faq(0, 0), sentences: 2, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 0, contentType: "statistic" },
+      { page: "services", key: `${service(0)}.body`, line: 3, contentType: "statistic" },
       { page: "home", key: faq(2, 0), sentences: 2 },
       { page: "services", key: `${service(0)}.body`, line: 0 },
     ],
@@ -126,7 +128,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "services", key: `${service(1)}.body`, line: 3, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 1, contentType: "statistic" },
+      { page: "services", key: `${service(1)}.body`, line: 7, contentType: "statistic" },
       { page: "home", key: faq(1, 1) },
       { page: "services", key: `${service(1)}.body`, line: 14 },
     ],
@@ -146,7 +148,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "services", key: `${service(2)}.body`, line: 0, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 2, contentType: "statistic" },
+      { page: "services", key: `${service(2)}.body`, line: 4, contentType: "statistic" },
       { page: "services", key: "page.services.visitFlow.description", contentType: "procedure" },
     ],
     relations: [
@@ -179,7 +181,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     name: { fi: "Ajanvaraus ja maksaminen", en: "Booking and payment" },
     description: {
       fi: "Ajan voi varata sivuston Varaa aika -painikkeella, sähköpostilla nora@norasoini.fi tai yhteydenottolomakkeella; vastaus tulee yleensä 1–2 arkipäivässä. Tapaaminen maksetaan paikan päällä.",
-      en: "Sessions are booked with the site's Book a session button, by email to nora@norasoini.fi or with the contact form; replies usually come within 1–2 business days. Sessions are paid in advance by card when booking.",
+      en: "Sessions are booked with the site's Book a session button, by email to nora@norasoini.fi or with the contact form; replies usually come within 1–2 business days. Sessions are paid on site.",
     },
     chunks: [
       { page: "home", key: faq(3, 1), contentType: "procedure" },
@@ -237,6 +239,20 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [{ page: "home", key: faq(2, 1) }],
   },
+  {
+    id: "e_019",
+    type: "Concept",
+    schemaType: "DefinedTerm",
+    group: "terms",
+    name: { fi: "Maksuton tutustumispuhelu", en: "Free introductory call" },
+    description: {
+      fi: "Ennen ajanvarausta voi pyytää maksuttoman, sitoutumattoman 15 minuutin tutustumispuhelun lomakkeella tai sähköpostilla.",
+      en: "Before booking you can ask for a free, no-commitment 15-minute introductory call with the contact form or by email.",
+    },
+    chunks: [
+      { page: "home", key: faq(3, 3), sentences: 2 },
+    ],
+  },
 
   // ── Who it is for ───────────────────────────────────────────────────────
   {
@@ -267,7 +283,6 @@ export const SITE: SiteSpec<Locale, PageKey> = {
     home: page(null, "homepage"),
     services: page("services", "services"),
     about: page("about", "about"),
-    pricing: page("pricing", "pricing"),
     contact: page("contact", "contact"),
   },
   groups: [

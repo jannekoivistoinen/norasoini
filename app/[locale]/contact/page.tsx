@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { COMPANY_METADATA, SITE_CONFIG, localePath } from "@/lib/constants";
 import { getTranslations } from "next-intl/server";
+import { contactGraph } from "@/lib/structured-data";
 import ContactPage from "@/components/pages/ContactPage";
 
 // Update Props type to use PageProps
@@ -54,36 +55,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-
-  const contactSchema = {
-    "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
-    "@id": `${COMPANY_METADATA.url}#localbusiness`,
-    name: COMPANY_METADATA.name,
-    url: COMPANY_METADATA.url,
-    email: COMPANY_METADATA.contact.email,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Espoo",
-      addressCountry: "FI",
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      email: COMPANY_METADATA.contact.email,
-      contactType: "customer service",
-      availableLanguage: ["Finnish", "English"],
-    },
-    areaServed: [
-      { "@type": "City", name: "Espoo" },
-      locale === "fi" ? "Verkossa" : "Online",
-    ],
-  };
+  const structuredData = contactGraph(locale === "en" ? "en" : "fi");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <ContactPage />
     </>
