@@ -8,8 +8,8 @@ import { plain } from "@/lib/entitymap/build";
  *
  * Every fact here must be visible on the site. Names, descriptions and FAQ
  * answers are read from messages/*.json, so copy edits flow through. Prices
- * are written out for schema.org, and the build fails if a price is no longer
- * in the pricing copy (see `mustAppear`).
+ * are written out for schema.org, and the build fails if a price or length is
+ * no longer in that service's copy on the services page (see `mustAppear`).
  */
 
 export type Locale = "fi" | "en";
@@ -41,25 +41,45 @@ function mustAppear(needle: string, source: string, where: string) {
 
 /** Services in the order of page.services.items. */
 const SERVICES = [
-  { price: 89, minutes: 60, online: true, priceText: { fi: "89 € / kerta", en: "€89 per session" } },
-  { price: 89, minutes: 60, online: false, priceText: { fi: "89 € / kerta", en: "€89 per session" } },
-  { price: 129, minutes: 90, online: false, priceText: { fi: "129 € / kerta", en: "€129 per session" } },
+  {
+    price: 89,
+    minutes: 60,
+    online: true,
+    name: { fi: "Lyhytterapia", en: "Short-term therapy" },
+    priceText: { fi: "Hinta: 89 €", en: "Price: €89" },
+  },
+  {
+    price: 89,
+    minutes: 60,
+    online: false,
+    name: { fi: "Kraniosakraaliterapia", en: "Craniosacral therapy" },
+    priceText: { fi: "Hinta: 89 €", en: "Price: €89" },
+  },
+  {
+    price: 129,
+    minutes: 90,
+    online: false,
+    name: {
+      fi: "Yhdistelmähoito: lyhytterapia + kraniosakraaliterapia",
+      en: "Combination session: short-term therapy + craniosacral therapy",
+    },
+    priceText: { fi: "Hinta: 129 €", en: "Price: €129" },
+  },
 ] as const;
 
 const PRICE_RANGE = "89–129 €";
 
 for (const locale of ["fi", "en"] as const) {
-  const body = MESSAGES[locale].page.pricing.body;
-  const lines = body.split("\n\n");
   SERVICES.forEach((s, i) => {
-    mustAppear(s.priceText[locale], lines[i] ?? "", `${locale} pricing line ${i + 1}`);
-    mustAppear(`(${s.minutes} min)`, lines[i] ?? "", `${locale} pricing line ${i + 1}`);
+    const item = MESSAGES[locale].page.services.items[i];
+    const where = `${locale} service ${i + 1} on the services page`;
+    mustAppear(s.name[locale], item.title, where);
+    mustAppear(s.priceText[locale], item.body, where);
+    mustAppear(`${s.minutes} min`, item.body, where);
   });
 }
 
-/** Pricing-line name, e.g. "Lyhytterapia" (without place). */
-const serviceName = (locale: Locale, i: number) =>
-  plain(MESSAGES[locale].page.pricing.body.split("\n\n")[i]).replace(/\s*\(.*$/, "");
+const serviceName = (locale: Locale, i: number) => SERVICES[i].name[locale];
 
 const address = {
   "@type": "PostalAddress",
@@ -100,7 +120,7 @@ function offer(locale: Locale, i: number) {
     "@type": "Offer",
     price: String(s.price),
     priceCurrency: "EUR",
-    url: pageUrl(locale, "pricing"),
+    url: pageUrl(locale, "services"),
     itemOffered: { "@id": ids.service(i) },
   };
 }
@@ -142,7 +162,7 @@ function business(locale: Locale) {
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: m.page.pricing.hero.heading,
+      name: m.component.nav.services,
       itemListElement: SERVICES.map((_, i) => offer(locale, i)),
     },
   };
@@ -197,8 +217,4 @@ export function aboutGraph(locale: Locale) {
 
 export function contactGraph(locale: Locale) {
   return graph(business(locale), person(locale));
-}
-
-export function pricingGraph(locale: Locale) {
-  return graph(business(locale), ...allServices(locale));
 }

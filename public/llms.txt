@@ -2,7 +2,7 @@
 
 > Nora Soini is a short-term therapist in presence and systemic approaches (LST) and a craniosacral therapist in Espoo, Finland. She offers short-term therapy in the Tapiola area of Espoo and online, craniosacral therapy in Tapiola, and combination sessions of both.
 
-The site is in Finnish (default, no URL prefix) and English (under /en). Prices change over time: read them from the pricing page rather than older copies.
+The site is in Finnish (default, no URL prefix) and English (under /en). Prices change over time: read them from the services page rather than older copies.
 
 - Short-term therapy: 60 min, €89 per session, in Espoo or online by video call
 - Craniosacral therapy: 60 min, €89 per session, in person in Espoo
@@ -34,9 +34,8 @@ It is a poor fit when someone needs a medical examination, diagnosis or treatmen
 ## Pages
 
 - [Home](https://www.norasoini.fi/en): introduction, situations Nora can help with, how to get started, and frequently asked questions (therapy, craniosacral therapy, sessions and location, payments and booking, cancellations)
-- [Services](https://www.norasoini.fi/en/services): short-term therapy, craniosacral therapy and combination sessions, how a session unfolds, client testimonials
+- [Services](https://www.norasoini.fi/en/services): short-term therapy, craniosacral therapy and combination sessions with prices and session lengths, how a session unfolds, client testimonials
 - [About Nora](https://www.norasoini.fi/en/about): her background, training and the three cornerstones of her practice
-- [Pricing](https://www.norasoini.fi/en/pricing): prices and session lengths
 - [Contact](https://www.norasoini.fi/en/contact): booking and contact form
 
 ## Suomeksi
@@ -44,5 +43,4 @@ It is a poor fit when someone needs a medical examination, diagnosis or treatmen
 - [Etusivu](https://www.norasoini.fi/)
 - [Palvelut](https://www.norasoini.fi/palvelut)
 - [Noran tarina](https://www.norasoini.fi/noran-tarina)
-- [Hinnasto](https://www.norasoini.fi/hinnasto)
 - [Yhteystiedot](https://www.norasoini.fi/yhteystiedot)

@@ -10,7 +10,7 @@ import type { EntitySpec, PageSpec, SiteSpec } from "./build";
  */
 
 export type Locale = "fi" | "en";
-type PageKey = "home" | "services" | "about" | "pricing" | "contact";
+type PageKey = "home" | "services" | "about" | "contact";
 
 const BASE_URL = COMPANY_METADATA.url.replace(/\/$/, "");
 const ROUTES = SITE_CONFIG.i18n.routes;
@@ -103,7 +103,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "home", key: faq(0, 0), sentences: 2, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 0, contentType: "statistic" },
+      { page: "services", key: `${service(0)}.body`, line: 3, contentType: "statistic" },
       { page: "home", key: faq(2, 0), sentences: 2 },
       { page: "services", key: `${service(0)}.body`, line: 0 },
     ],
@@ -128,7 +128,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "services", key: `${service(1)}.body`, line: 3, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 1, contentType: "statistic" },
+      { page: "services", key: `${service(1)}.body`, line: 7, contentType: "statistic" },
       { page: "home", key: faq(1, 1) },
       { page: "services", key: `${service(1)}.body`, line: 14 },
     ],
@@ -148,7 +148,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     },
     chunks: [
       { page: "services", key: `${service(2)}.body`, line: 0, contentType: "definition" },
-      { page: "pricing", key: "page.pricing.body", line: 2, contentType: "statistic" },
+      { page: "services", key: `${service(2)}.body`, line: 4, contentType: "statistic" },
       { page: "services", key: "page.services.visitFlow.description", contentType: "procedure" },
     ],
     relations: [
@@ -283,7 +283,6 @@ export const SITE: SiteSpec<Locale, PageKey> = {
     home: page(null, "homepage"),
     services: page("services", "services"),
     about: page("about", "about"),
-    pricing: page("pricing", "pricing"),
     contact: page("contact", "contact"),
   },
   groups: [

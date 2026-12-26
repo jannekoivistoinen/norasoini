@@ -4,7 +4,7 @@ Who the simulated testers are for norasoini.fi. `/damngood-loop:user-test` reads
 
 ## What is being tested
 
-- Product: website norasoini.fi, Nora Soini's therapy practice in Espoo. Finnish (default, no prefix) and English (/en). Pages: home, services, about, contact, pricing (pricing is linked from the footer, not the main nav). Booking opens an external booking dialog ("Varaa aika") or the contact form.
+- Product: website norasoini.fi, Nora Soini's therapy practice in Espoo. Finnish (default, no prefix) and English (/en). Pages: home, services (with prices), about, contact. The separate pricing page was removed 26.12.2026. Booking opens an external booking dialog ("Varaa aika") or the contact form.
 - Preview: `npm run build && npm run start` on http://localhost:3000 (cloud sessions: the Font Awesome registry in .npmrc is unreachable; install with the public npm registry without committing the lockfile), or the Vercel preview of the pull request.
 - Production: https://www.norasoini.fi (blocked from cloud containers; build origin/main locally as the production stand-in).
 
@@ -16,7 +16,7 @@ People who come to Nora for therapy, not the site's owner. Biggest first. Shares
 2. People at a turning point in life (guess, confirm): 45 to 65, Finnish, desktop or phone, unsure therapy is "for them". Want confidentiality, how long it lasts, whether they can talk first. Source: testimonials (Jenni, Katja 57), about page.
 3. People looking for craniosacral therapy for tension, sleep or restlessness: Finnish, phone. Want what it is, what happens (clothed?), price and where. Source: craniosacral copy and testimonials.
 4. English-speaking residents of Espoo (expats): English, phone. Want online sessions, price, how to pay and book. Source: English site version.
-5. People comparing costs or using an employer wellbeing benefit (guess, confirm): Finnish, desktop. Want the full price list including the combination session, Kela, cancellation terms. Source: pricing page and FAQ.
+5. People comparing costs or using an employer wellbeing benefit (guess, confirm): Finnish, desktop. Want the full price list including the combination session, Kela, cancellation terms. Source: services page and FAQ.
 
 ## Core tasks
 

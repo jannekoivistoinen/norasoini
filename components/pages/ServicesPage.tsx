@@ -69,7 +69,6 @@ export default function ServicesPage() {
   const locale = useLocale();
 
   const contactHref = localePath(locale, SITE_CONFIG.i18n.routes.contact[locale as keyof typeof SITE_CONFIG.i18n.routes.contact]);
-  const pricingHref = localePath(locale, SITE_CONFIG.i18n.routes.pricing[locale as keyof typeof SITE_CONFIG.i18n.routes.pricing]);
   const items = t.raw("items") as ServiceItem[];
   const cardQuote = t("cardQuote");
   const terminalButtons: TerminalCTAButton[] = [

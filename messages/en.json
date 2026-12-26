@@ -313,24 +313,6 @@
         ]
       }
     },
-    "pricing": {
-      "metadata": {
-        "title": "Prices: short-term and craniosacral therapy | Nora Soini",
-        "description": "Short-term therapy and craniosacral therapy €89 per session, combination sessions €129. All prices and session lengths – Nora Soini, Espoo.",
-        "keywords": [
-          "pricing",
-          "rates",
-          "book a session",
-          "espoo",
-          "nora soini"
-        ]
-      },
-      "hero": {
-        "heading": "Pricing",
-        "ingress": "Prices for short-term therapy, craniosacral therapy and combination sessions."
-      },
-      "body": "**Short-term therapy** (60 min) — €89 per session · in Espoo or online\n\n**Craniosacral therapy** (60 min) — €89 per session · in Espoo\n\n**Combination session: short-term therapy + craniosacral therapy** (90 min) — €129 per session · in Espoo"
-    },
     "terms": {
       "metadata": {
         "title": "Terms – Nora Soini",
@@ -354,7 +336,6 @@
       "cta": "Welcome, exactly as you are",
       "ctaDescription": "I believe every person already has within them a direction toward balance. Sometimes we only need another person to walk beside us for a while.",
       "ctaButton": "Book a session",
-      "ctaButtonSecondary": "Pricing",
       "name": "Nora Soini",
       "tagline": "Therapist & craniosacral therapy · Espoo",
       "email": "nora@norasoini.fi",

@@ -314,18 +314,6 @@
         ]
       }
     },
-    "pricing": {
-      "metadata": {
-        "title": "Hinnasto: lyhytterapia ja kraniosakraaliterapia | Nora Soini",
-        "description": "Lyhytterapia ja kraniosakraaliterapia 89 € / kerta (60 min), yhdistelmähoito 129 € (90 min). Vastaanotto Tapiolan alueella Espoossa, lyhytterapia myös etänä.",
-        "keywords": ["hinnasto", "hinta", "varaa aika", "espoo", "nora soini"]
-      },
-      "hero": {
-        "heading": "Hinnasto",
-        "ingress": "Alla hinnat lyhytterapiaan, kraniosakraaliterapiaan ja yhdistelmähoitoon."
-      },
-      "body": "**Lyhytterapia** (60 min) — 89 € / kerta · Espoossa tai etänä\n\n**Kraniosakraaliterapia** (60 min) — 89 € / kerta · Espoossa\n\n**Yhdistelmähoito: lyhytterapia + kraniosakraaliterapia** (90 min) — 129 € / kerta · Espoossa"
-    },
     "terms": {
       "metadata": {
         "title": "Käyttöehdot – Nora Soini",
@@ -354,7 +342,6 @@
       "cta": "Tervetuloa juuri sellaisena kuin olet",
       "ctaDescription": "Uskon, että jokaisessa ihmisessä on jo olemassa suunta kohti tasapainoa. Joskus tarvitsemme vain toisen ihmisen kulkemaan hetken rinnalla.",
       "ctaButton": "Varaa aika",
-      "ctaButtonSecondary": "Hinnasto",
       "name": "Nora Soini",
       "tagline": "Läsnäolon ja systeemisyyden lyhytterapeutti (LSLT)",
       "email": "nora@norasoini.fi",
