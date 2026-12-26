@@ -110,6 +110,17 @@ export const NAVIGATION_LINKS: NavigationItem[] = [
     },
   },
   {
+    link: "pricing",
+    fi: {
+      name: "Hinnasto",
+      href: `/${SITE_CONFIG.i18n.routes.pricing.fi}`,
+    },
+    en: {
+      name: "Pricing",
+      href: `/en/${SITE_CONFIG.i18n.routes.pricing.en}`,
+    },
+  },
+  {
     link: "contact",
     fi: {
       name: "Yhteystiedot",

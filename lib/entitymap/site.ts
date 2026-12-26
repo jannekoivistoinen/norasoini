@@ -181,7 +181,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
     name: { fi: "Ajanvaraus ja maksaminen", en: "Booking and payment" },
     description: {
       fi: "Ajan voi varata sivuston Varaa aika -painikkeella, sähköpostilla nora@norasoini.fi tai yhteydenottolomakkeella; vastaus tulee yleensä 1–2 arkipäivässä. Tapaaminen maksetaan paikan päällä.",
-      en: "Sessions are booked with the site's Book a session button, by email to nora@norasoini.fi or with the contact form; replies usually come within 1–2 business days. Sessions are paid in advance by card when booking.",
+      en: "Sessions are booked with the site's Book a session button, by email to nora@norasoini.fi or with the contact form; replies usually come within 1–2 business days. Sessions are paid on site.",
     },
     chunks: [
       { page: "home", key: faq(3, 1), contentType: "procedure" },
